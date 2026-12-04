@@ -1,7 +1,8 @@
-# Churn Prediction Service
+# ChurnSense AI
 
-FastAPI service that predicts customer churn with a scikit-learn model
-and logs every prediction to MongoDB.
+Customer Churn Prediction and Analytics API
+
+
 
 ## Setup
 ```bash
